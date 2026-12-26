@@ -3,7 +3,7 @@
 A lightweight web application that fetches and displays live GitHub user profiles using the public GitHub REST API.
 
 ## Live Demo
-- **Site:** https://tanandbe26.github.io/github-profile-finder/
+- **Site:** https://github.com/tanandbe26/github-profile-finder.git
 - **Repository:** https://github.com/tanandbe26/github-profile-finder
 
 ## Features
